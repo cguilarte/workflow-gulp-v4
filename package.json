@@ -13,7 +13,7 @@
     "babel-plugin-transform-remove-strict-mode": "0.0.2",
     "babel-polyfill": "^6.26.0",
     "babel-preset-env": "^1.7.0",
-    "browser-sync": "^2.26.7",
+    "browser-sync": "^2.29.3",
     "cssnext": "^1.8.4",
     "gulp-autoprefixer": "^7.0.1",
     "gulp-babel": "^7.0.1",
